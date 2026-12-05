@@ -1,5 +1,6 @@
 node_modules/
 dist/
+.test-build/
 .env
 .env.*
 !.env.example
@@ -10,3 +11,4 @@ config.json
 *.log
 coverage/
 .scratch/
+.vscode/
